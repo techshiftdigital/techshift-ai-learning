@@ -2,6 +2,10 @@
 
 Free, practical artificial intelligence learning resources
 for students, professionals, and workplace users.
+## Sample Articles
+https://techshiftdigital.com/insights/50-free-software-alternatives/
+https://techshiftdigital.com/insights/ai-cyber-collapse-fact-check/
+https://techshiftdigital.com/insights/claude-riemann-hypothesis-proof/
 
 ## What You'll Find
 
