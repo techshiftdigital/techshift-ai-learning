@@ -23,8 +23,7 @@ https://techshiftdigital.com/insights/claude-riemann-hypothesis-proof/
 
 ## Featured Resource: Workplace AI Prompt Library
 
-A collection of practical prompts designed to help
-professionals use AI more effectively.
+[View and Copy 20 Workplace AI Prompts](TechShift_Workplace_AI_Prompt_Library.md)
 
 ### Topics Covered
 
